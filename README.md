@@ -2,7 +2,7 @@
 <h3 align="center">About me: Hello! I'm Daniel, a newcomer in IT. I developed a curiosity in this field and am officially transitioning into this career. I am currently participating in a Quality Assurance bootcamp and studying it. I am excited about the opportunities in IT as they allow me to learn about QA, machine learning, etc. This helps me grow in this dynamic field and apply my knowledge creatively.</h3>
 
 <h3 align="left">Connect with me:</h3>
-<p align="left">
+<p align="left"> www.linkedin.com/in/daniel-rivero-morales
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
