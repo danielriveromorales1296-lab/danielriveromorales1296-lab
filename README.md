@@ -8,8 +8,6 @@ I am seeking my first professional opportunity as a QA Engineer, with a focus on
 <p align="left"> www.linkedin.com/in/daniel-rivero-morales
 </p>
 
-- :mailbox:How to reach me: [![Linkedin Badge](https://img.shields.io/badge/-Blopa-blue?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/pablopérezyaryes)
-
 ---
 
 ### :hammer_and_wrench: Languages and Dev Tools :
