@@ -1,4 +1,4 @@
-<h1 align="center">Hola , soy Daniel Rivero</h1>
+<h1 align="center">Hola , soy Daniel Rivero (https://www.youtube.com/channel/UCietjxpksncMdOUkycv5nqA)<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px"></h1>
 <h3 align="center">About me:
   Hello! I'm Daniel, a newcomer in IT. I developed a curiosity in this field and am officially transitioning into this career. I am currently participating in a Quality Assurance bootcamp and studying it. I am excited about the opportunities in IT as they allow me to learn about QA, machine learning, etc. This helps me grow in this dynamic field and apply my knowledge creatively.
 My background in laws as an Attorney helped me develop strong analytical skills, attention to detail, and precision. I now apply these skills to software QA, learning automation with Selenium and Python, API testing with Postman, and data validation using SQL.
